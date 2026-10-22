@@ -7,6 +7,9 @@ This release adds:
 
 ## Steps
 
-1. Pull the latest code: `git pull origin main`
-2. Check out the tag: `git checkout v1.0.5`
-3. Build/restart as usual for your setup
+1. cd ~/WallCalToDo
+1. `git pull origin main`
+1. git fetch --tags
+1. git checkout v1.0.5
+1. ./pi-setup/install.sh                # landscape (default)
+1. ./pi-setup/install.sh --rotate 90    # portrait mount
