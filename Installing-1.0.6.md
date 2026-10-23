@@ -7,7 +7,7 @@ This release adds:
 
 ## Steps
 
-1. cd ~/WallCalToDo
+1. `cd ~/WallCalToDo`
 1. `git pull origin main`
 1. `git fetch --tags`
 1. `git checkout v1.0.6`
