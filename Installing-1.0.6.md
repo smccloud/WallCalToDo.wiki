@@ -9,7 +9,7 @@ This release adds:
 
 1. cd ~/WallCalToDo
 1. `git pull origin main`
-1. git fetch --tags
-1. git checkout v1.0.6
-1. ./pi-setup/install.sh                # landscape (default)
-1. ./pi-setup/install.sh --rotate 90    # portrait mount
+1. `git fetch --tags`
+1. `git checkout v1.0.6`
+1. `./pi-setup/install.sh`                # landscape (default)
+1. `./pi-setup/install.sh --rotate 90`    # portrait mount
