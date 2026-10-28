@@ -2,6 +2,7 @@ Welcome to the WallCalToDo wiki!
 
 ## Pages
 
+- [Installing 1.0.8](Installing-1.0.8)
 - [Installing 1.0.7](Installing-1.0.7)
 - [Installing 1.0.6](Installing-1.0.6)
 - [Installing 1.0.5](Installing-1.0.5)
