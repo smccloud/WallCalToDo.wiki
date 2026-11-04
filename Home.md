@@ -1,4 +1,4 @@
-Welcome to the WallCalToDo wiki!
+- [Installing 1.1.0](Installing-1.1.0)
 
 ## Pages
 
