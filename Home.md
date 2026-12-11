@@ -1,5 +1,6 @@
 ## Pages
 
+- [Installing 1.3.0](Installing-1.3.0)
 - [Installing 1.2.2](Installing-1.2.2)
 - [Installing 1.2.1](Installing-1.2.1)
 - [Installing 1.2.0](Installing-1.2.0)
